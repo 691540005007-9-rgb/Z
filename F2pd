@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>โปรไฟล์ของ ยศภัทร จินดาศ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #2b5876;
+            --secondary-color: #4e4376;
+            --text-color: #333;
+            --bg-color: #f5f7fa;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Sarabun', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--text-color);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .profile-container {
+            background-color: var(--card-bg);
+            max-width: 600px;
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            animation: fadeIn 0.8s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .profile-header {
+            background: linear-gradient(to right, #4e4376, #2b5876);
+            padding: 40px 20px;
+            text-align: center;
+            color: #fff;
+            position: relative;
+        }
+
+        .avatar-placeholder {
+            width: 120px;
+            height: 120px;
+            background-color: #fff;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 48px;
+            color: var(--primary-color);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .profile-header h1 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 5px;
+            letter-spacing: 0.5px;
+        }
+
+        .profile-header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .profile-body {
+            padding: 30px;
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 5px;
+        }
+
+        .history-box {
+            background-color: #f8f9fa;
+            border-left: 4px solid var(--secondary-color);
+            padding: 15px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 25px;
+        }
+
+        .history-box h3 {
+            font-size: 16px;
+            color: #4e4376;
+            margin-bottom: 5px;
+        }
+
+        .history-box p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+
+        .skill-tag {
+            background-color: #e8f0fe;
+            color: var(--primary-color);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .contact-list {
+            list-style: none;
+        }
+
+        .contact-list li {
+            font-size: 14px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            color: #555;
+        }
+
+        .contact-list li::before {
+            content: "•";
+            color: var(--secondary-color);
+            font-size: 20px;
+            margin-right: 10px;
+            line-height: 1;
+        }
+
+        .profile-footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            color: #999;
+            border-top: 1px solid #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-container">
+        <div class="profile-header">
+            <div class="avatar-placeholder">👤</div>
+            <h1>ยศภัทร จินดาศ</h1>
+            <p>ยินดีต้อนรับสู่เว็บไซต์โปรไฟล์ส่วนตัวของฉัน</p>
+        </div>
+
+        <div class="profile-body">
+            
+            <h2 class="section-title">ประวัติการศึกษา (History)</h2>
+            <div class="history-box">
+                <h3>โรงเรียนกาฬสินธุ์พิทยาสรรพ์ (Kalasinpit School)</h3>
+                <p>ศิษย์เก่า / กำลังศึกษาอยู่ที่โรงเรียนกาฬสินธุ์พิทยาสรรพ์ สถาบันการศึกษาชั้นนำในจังหวัดกาฬสินธุ์ ที่มุ่งเน้นการพัฒนาศักยภาพของผู้เรียนทั้งในด้านวิชาการ กิจกรรม และคุณธรรม</p>
+            </div>
+
+            <h2 class="section-title">ความสามารถและความสนใจ (Skills)</h2>
+            <div class="skills-container">
+                <span class="skill-tag">การเรียนรู้</span>
+                <span class="skill-tag">เทคโนโลยี</span>
+                <span class="skill-tag">กิจกรรมโรงเรียน</span>
+                <span class="skill-tag">งานอดิเรก</span>
+            </div>
+
+            <h2 class="section-title">ช่องทางการติดต่อ (Contact)</h2>
+            <ul class="contact-list">
+                <li>Email: your.email@example.com</li>
+                <li>Facebook: ยศภัทร จินดาศ</li>
+                <li>ที่อยู่: จังหวัดกาฬสินธุ์, ประเทศไทย</li>
+            </ul>
+
+        </div>
+
+        <div class="profile-footer">
+            © 2026 ยศภัทร จินดาศ. All Rights Reserved.
+        </div>
+    </div>
+
+</body>
+</html>
